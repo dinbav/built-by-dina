@@ -1,0 +1,27 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "dinas-reframe-and-rise",
+  "version": "1.0.0",
+  "description": "מנטורית לניסוח תשובות כנות לשאלות רגישות בראיונות עבודה, עם מאגר שאלות HR, תרגול STAR וסימולציית שאלות המשך.",
+  "author": {
+    "name": "Dina Bavli"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Dina’s Reframe & Rise",
+        "shortDescription": "תרגול שאלות רגישות בראיון",
+        "longDescription": "מנטורית לניסוח תשובות כנות לשאלות רגישות בראיונות עבודה, עם מאגר שאלות HR, תרגול STAR וסימולציית שאלות המשך.",
+        "developerName": "Dina Bavli",
+        "category": "Productivity",
+        "defaultPrompt": [
+          "איך לענות כששואלים למה עזבתי?",
+          "תני לי שאלה על קונפליקט מתוך המאגר ונתרגל STAR.",
+          "יש לי תשובה מוכנה. בואי נתרגל שאלת המשך ב־Shield Mode."
+        ],
+        "logo": "./assets/icon.svg",
+        "composerIcon": "./assets/icon.svg"
+      }
+    }
+  }
+}
