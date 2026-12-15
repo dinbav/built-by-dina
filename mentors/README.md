@@ -1,29 +1,52 @@
-# המנטוריות של דינה
+<div align="center">
+  <p><a href="../README.md">Built by Dina</a> &nbsp; / &nbsp; Career tools</p>
+  <h1>AI Career Mentors</h1>
+  <p>Practice the two questions that can change an interview.</p>
+  <p><strong>ChatGPT · English &amp; Hebrew · v1.1.0</strong></p>
+  <p><a href="#install-in-chatgpt">Installation guide</a> &nbsp; · &nbsp; <a href="README.he.md"><strong>הוראות בעברית</strong></a></p>
+</div>
 
-[English guide](../README.md#install-in-chatgpt)
+---
 
-בגרסה 1.1.0 ההנחיות, הפתיחים וחומרי העזר באנגלית. אפשר להתכתב בעברית או באנגלית וגם לבקש ״תני לי משוב בעברית ונסחי את התשובה לראיון באנגלית״. אם התקנת גרסה קודמת, הורידי את החבילה החדשה כדי לקבל את העדכון.
+<img align="right" width="62" src="wow-factor-mentor/chatgpt/assets/icon.svg" alt="">
 
-אפשר לבחור מנטורית אחת או להתקין את שתיהן בנפרד.
+## “Tell me about yourself.”
 
-### ✨ Wow Factor Mentor
+**Wow Factor Mentor** helps you spot the achievement you keep leaving out. Start with a project, work out what you personally contributed, then turn it into a pitch, a résumé bullet or a LinkedIn introduction.
 
-מה עשית בפרויקט שנראה לך מובן מאליו, אבל כדאי שהמראיינת תשמע? אפשר להתחיל עם ״אני כל הזמן אומרת מה עשינו בצוות. תעזרי לי להסביר מה אני עשיתי״.
+> “I keep saying ‘we built it.’ Help me explain my part without taking credit for the whole team.”
 
-[הורדת Wow Factor ל־ChatGPT](https://github.com/dinbav/built-by-dina/raw/refs/heads/main/mentors/wow-factor-mentor/chatgpt/dinas-wow-factor-mentor.zip) · [מידע נוסף](wow-factor-mentor/)
+**[Download Wow Factor Mentor (.zip)](https://github.com/dinbav/built-by-dina/raw/refs/heads/main/mentors/wow-factor-mentor/chatgpt/dinas-wow-factor-mentor.zip)** &nbsp; · &nbsp; [Explore the mentor](wow-factor-mentor/)
 
-### 💚 Reframe & Rise
+---
 
-אם יש שאלה שאת מקווה שלא ישאלו אותך בריאיון, אפשר לתרגל אותה כאן. למשל ״אני רוצה להסביר למה עזבתי בלי להיכנס לפרטים אישיים״.
+<img align="right" width="62" src="reframe-and-rise/chatgpt/assets/icon.svg" alt="">
 
-[הורדת Reframe & Rise ל־ChatGPT](https://github.com/dinbav/built-by-dina/raw/refs/heads/main/mentors/reframe-and-rise/chatgpt/dinas-reframe-and-rise.zip) · [מידע נוסף](reframe-and-rise/)
+## “Why did you leave?”
 
-## התקנה
+**Reframe & Rise** helps you find an honest answer you feel comfortable saying out loud. Choose from 46 interview prompts, structure a story with STAR or try **Shield Mode** to rehearse follow-up questions one at a time.
 
-1. הורידי למחשב את קובץ ה־ZIP של המנטורית והשאירי אותו סגור.
-2. פתחי את [ChatGPT](https://chatgpt.com/) בדפדפן. בתפריט Plugins בחרי Add ZIP file והעלי את הקובץ.
-3. בשיחה חדשה הקלידי @ ובחרי את המנטורית בשמה.
+> “I was let go. Help me explain what happened in two sentences while keeping the personal details private.”
 
-אם אין לך אפשרות להעלות תוסף, פתחי את הקישור למידע נוסף ליד המנטורית שבחרת. העתיקי את ההנחיות מתוך Instructions לשיחה חדשה וצרפי את קובץ הידע מתוך Reference. כתבי ״השתמשי בהנחיות ובקובץ המצורף כדי לתרגל איתי״.
+**[Download Reframe & Rise (.zip)](https://github.com/dinbav/built-by-dina/raw/refs/heads/main/mentors/reframe-and-rise/chatgpt/dinas-reframe-and-rise.zip)** &nbsp; · &nbsp; [Explore the mentor](reframe-and-rise/)
 
-כל התקנה יוצרת עותק אישי. אפשר לחזור לכאן כדי להוריד גרסה חדשה. מומלץ להשמיט שמות, פרטים מזהים ומידע חסוי. אם יש לך משוב, שתפי דוגמה בדויה בלבד כי הריפו ציבורי.
+---
+
+## Install in ChatGPT
+
+1. **Choose a mentor.** Download its ZIP above and keep it zipped.
+2. **Import the file.** Open [ChatGPT](https://chatgpt.com/) in a desktop browser and choose **Plugins → Add ZIP file**.
+3. **Start a new chat.** Type `@`, select the mentor and try one of the prompts above.
+
+You can install both mentors separately. Each import creates a personal copy. To get an update, download the latest ZIP from this page.
+
+> [!TIP]
+> Preparing for an interview in English? Try “Ask me the interview questions in English, then give me feedback in Hebrew.”
+
+### Can’t find Add ZIP file?
+
+Use a regular chat instead. Open the [Wow Factor guide](wow-factor-mentor/README.md#use-in-a-regular-chat) or the [Reframe & Rise guide](reframe-and-rise/README.md#use-in-a-regular-chat) for the instructions and reference file.
+
+### A note on privacy
+
+Use placeholders for names and employers. Leave identifying details and confidential work materials out of your examples. If you [send feedback](https://github.com/dinbav/built-by-dina/issues), use a fictional scenario. GitHub issues are public.

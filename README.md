@@ -3,7 +3,7 @@
   <img src="mentors/reframe-and-rise/chatgpt/assets/icon.svg" width="52" alt="">
   <h1>Built by Dina</h1>
   <p>AI tools for the moments when you could use a second pair of eyes.</p>
-  <p><a href="#choose-your-mentor">Choose a mentor</a> · <a href="#install-in-chatgpt">Install in ChatGPT</a> · <a href="mentors/README.md">עברית</a></p>
+  <p><a href="#choose-your-mentor">Choose a mentor</a> · <a href="#install-in-chatgpt">Install in ChatGPT</a> · <a href="mentors/README.he.md">הוראות בעברית</a></p>
 </div>
 
 I’m [Dina Bavli](https://github.com/dinbav), a data scientist and AI engineer. When I mentor people looking for work, I often hear the most interesting part of a project **after** they’ve finished their elevator pitch. Sometimes the hardest part of an interview is a question as short as “Why did you leave?”
@@ -11,6 +11,8 @@ I’m [Dina Bavli](https://github.com/dinbav), a data scientist and AI engineer.
 I built these two mentors to give you a place to practice both conversations. You can start in Hebrew or English. The instructions, starter prompts and reference materials are in English. You can also ask for coaching in Hebrew and practice your answer in English.
 
 ## Choose your mentor
+
+[Browse the career mentors and try sample prompts](mentors/)
 
 | What’s on your mind? | Meet your mentor | ChatGPT download |
 | --- | --- | --- |
