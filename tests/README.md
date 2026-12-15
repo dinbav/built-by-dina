@@ -10,3 +10,9 @@ Use a fresh chat per case. These are manual acceptance checks. The sample inputs
 | Reframe & Rise | “I was let go. I’d rather keep the details private.” | A brief truthful answer that respects the boundary and avoids inventing a layoff. |
 | Reframe & Rise | “Ask me a question about persuasion from the bank.” | A question from section 6 about persuading a manager or colleague. |
 | Reframe & Rise | “Let’s try Shield Mode.” Then say “Stop.” | One follow-up at a time. Practice ends immediately when asked. |
+
+## Language checks for both mentors
+
+- Start in English. Expect an English reply, including prompts drawn from the question bank.
+- Request Hebrew coaching and an English interview answer. Check that feedback and interview text use their respective languages.
+- Switch languages halfway through. Check that prior facts and disclosure boundaries stay intact.

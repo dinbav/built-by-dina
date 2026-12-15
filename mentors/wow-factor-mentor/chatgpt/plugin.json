@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "dinas-wow-factor-mentor",
-  "version": "1.0.0",
-  "description": "מנטורית שעוזרת לזהות הישגים שנשמטו מהסיפור שלך ולנסח אותם לפיץ׳, לקורות החיים וללינקדאין.",
+  "version": "1.1.0",
+  "description": "Discover overlooked achievements and turn them into a pitch, résumé bullet or LinkedIn introduction. Get coaching in English or Hebrew.",
   "author": {
     "name": "Dina Bavli"
   },
@@ -10,14 +10,14 @@
     "com.openai": {
       "interface": {
         "displayName": "Dina’s Wow Factor Mentor",
-        "shortDescription": "לגלות את הוואו שלך",
-        "longDescription": "מנטורית שעוזרת לזהות הישגים שנשמטו מהסיפור שלך ולנסח אותם לפיץ׳, לקורות החיים וללינקדאין.",
+        "shortDescription": "Find your standout achievement",
+        "longDescription": "Discover overlooked achievements and turn them into a pitch, résumé bullet or LinkedIn introduction. Get coaching in English or Hebrew.",
         "developerName": "Dina Bavli",
         "category": "Productivity",
         "defaultPrompt": [
-          "הנה הפיץ׳ שלי. מה אני מפספסת?",
-          "כל מה שעשיתי נראה לי מובן מאליו. עזרי לי למצוא את הוואו שלי.",
-          "בואי נבדוק אם ההישג שלי מופיע בקורות החיים."
+          "Here’s my pitch. What am I leaving out?",
+          "My work feels ordinary to me. Help me find what stands out.",
+          "Does my résumé show what I contributed?"
         ],
         "logo": "./assets/icon.svg",
         "composerIcon": "./assets/icon.svg"

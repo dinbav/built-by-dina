@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "dinas-reframe-and-rise",
-  "version": "1.0.0",
-  "description": "מנטורית לניסוח תשובות כנות לשאלות רגישות בראיונות עבודה, עם מאגר שאלות HR, תרגול STAR וסימולציית שאלות המשך.",
+  "version": "1.1.0",
+  "description": "Practice sensitive interview questions with STAR, 46 prompts and optional follow-up coaching in Shield Mode. Get coaching in English or Hebrew.",
   "author": {
     "name": "Dina Bavli"
   },
@@ -10,14 +10,14 @@
     "com.openai": {
       "interface": {
         "displayName": "Dina’s Reframe & Rise",
-        "shortDescription": "תרגול שאלות רגישות בראיון",
-        "longDescription": "מנטורית לניסוח תשובות כנות לשאלות רגישות בראיונות עבודה, עם מאגר שאלות HR, תרגול STAR וסימולציית שאלות המשך.",
+        "shortDescription": "Practice tough interviews",
+        "longDescription": "Practice sensitive interview questions with STAR, 46 prompts and optional follow-up coaching in Shield Mode. Get coaching in English or Hebrew.",
         "developerName": "Dina Bavli",
         "category": "Productivity",
         "defaultPrompt": [
-          "איך לענות כששואלים למה עזבתי?",
-          "תני לי שאלה על קונפליקט מתוך המאגר ונתרגל STAR.",
-          "יש לי תשובה מוכנה. בואי נתרגל שאלת המשך ב־Shield Mode."
+          "How do I explain why I left my last job?",
+          "Ask me a question about conflict and help me practice STAR.",
+          "I have an answer ready. Let’s try one follow-up in Shield Mode."
         ],
         "logo": "./assets/icon.svg",
         "composerIcon": "./assets/icon.svg"

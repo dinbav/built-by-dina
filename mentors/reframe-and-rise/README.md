@@ -2,7 +2,9 @@
 
 Start with a question you find hard to answer. You decide what stays private. For a behavioral example, practice Situation, Task, Action and Result (STAR). Ask for Shield Mode to rehearse one follow-up at a time. You can stop at any point.
 
-[Download ChatGPT v1.0.0](https://github.com/dinbav/built-by-dina/raw/refs/heads/main/mentors/reframe-and-rise/chatgpt/dinas-reframe-and-rise.zip) · [Install](../../README.md#install-in-chatgpt) · [עברית](../README.md)
+[Download ChatGPT v1.1.0](https://github.com/dinbav/built-by-dina/raw/refs/heads/main/mentors/reframe-and-rise/chatgpt/dinas-reframe-and-rise.zip) · [Install](../../README.md#install-in-chatgpt) · [עברית](../README.md)
+
+The plugin includes English instructions and reference material. Start in English or Hebrew, or ask for feedback in one language and a draft in the other.
 
 ## Try this
 
