@@ -1,0 +1,27 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "Dina Bavli"
+  },
+  "description": "Dub videos, compare Kokoro voices, and preview the first ten seconds before exporting.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [
+          "Interactive"
+        ],
+        "category": "Productivity",
+        "defaultPrompt": [
+          "Dub this video using the default voice.",
+          "Let me compare English voices.",
+          "Preview the first ten seconds."
+        ],
+        "developerName": "Dina Bavli",
+        "displayName": "Video Voice",
+        "shortDescription": "Dub video and compare voices"
+      }
+    }
+  },
+  "name": "video-voice",
+  "version": "0.1.4"
+}

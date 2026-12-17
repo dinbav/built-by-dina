@@ -4,7 +4,7 @@ from zipfile import ZipFile
 import json
 
 root = Path(__file__).resolve().parent
-packages = list(root.glob("mentors/*/chatgpt"))
+packages = sorted(root.glob("*/*/chatgpt"))
 assert packages, "No ChatGPT packages found"
 for folder in packages:
     slug = folder.parent.name

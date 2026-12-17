@@ -1,0 +1,17 @@
+{
+  "name": "dina-video-voice",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "build": "mkdir -p dist && cp index.html dist/index.html && esbuild app.mjs --bundle --format=esm --minify --outfile=dist/app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "commonjs",
+  "dependencies": {
+    "@mediabunny/aac-encoder": "1.66.8",
+    "esbuild": "0.28.2",
+    "kokoro-js": "1.2.1",
+    "mediabunny": "1.66.8"
+  }
+}

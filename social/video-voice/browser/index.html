@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Video Voice</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f3e9;color:#28221c;font:16px/1.5 system-ui,sans-serif}main{max-width:42rem;margin:3rem auto;padding:0 1.25rem}h1{font:600 clamp(2rem,6vw,3.5rem)/1.1 Georgia,serif;margin:0}p{max-width:58ch}form,section{background:#fffdf7;padding:1.4rem;border:1px solid #dfd4c1;border-radius:16px;margin:1.1rem 0}label{display:block;margin:.9rem 0}input,select,textarea{display:block;margin-top:.3rem;max-width:100%;font:inherit}textarea{width:100%;resize:vertical}button,a.download{color:white;background:#354f3c;border:0;border-radius:8px;padding:.65rem 1rem;font:inherit;cursor:pointer}button:disabled{opacity:.5}audio,video{width:100%;max-height:55vh;margin:.7rem 0}small{display:block;color:#54483e}h2{font-size:1.2rem;margin:0}#status{min-height:1.5em}#result{margin-top:.8rem}
+</style>
+<main>
+<h1>Video Voice</h1>
+<p>Add English narration to an MP4. Your video and script are processed in this browser. The first run downloads the Kokoro voice model.</p>
+<form id="dub">
+<label>Source MP4<input type="file" id="video" accept="video/mp4,.mp4" required></label>
+<label>English SRT<input type="file" id="srt" accept=".srt"></label>
+<label>Or paste a narration script or timed SRT<textarea id="cues" rows="4" placeholder="Paste your English narration here."></textarea></label>
+<label>Narrator<select id="voice"></select></label>
+<label>Opening voice<select id="opening"><option value="">Same as narrator</option></select></label>
+<button id="quick-preview" type="submit" value="sample" hidden>Preview first 10 seconds</button>
+<button type="submit" value="full">Export narrated MP4</button>
+</form>
+<section><h2>Audition a voice</h2>
+<p>The window is open. A light breeze moves through the room.</p>
+<button id="audition" type="button">Play selected narrator</button>
+<audio id="sample" controls hidden></audio>
+</section>
+<p id="status" role="status" aria-live="polite"></p>
+<div id="result"></div>
+</main>
+<script type="module" src="./app.js"></script>
